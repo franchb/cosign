@@ -1,11 +1,11 @@
 module github.com/sigstore/cosign/test/fakeoidc
 
-go 1.23.2
+go 1.25.0
 
 require gopkg.in/square/go-jose.v2 v2.6.0
 
 require (
 	github.com/google/go-cmp v0.6.0 // indirect
 	github.com/stretchr/testify v1.8.4 // indirect
-	golang.org/x/crypto v0.35.0 // indirect
+	golang.org/x/crypto v0.52.0 // indirect
 )
